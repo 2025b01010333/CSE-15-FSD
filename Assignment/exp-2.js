@@ -1,6 +1,4 @@
 const fs = require('fs');
-
-// CREATE
 fs.writeFile('student.txt', 'Name: Anurag\nCourse: B.Tech CSE', (err) => {
     if (err) {
         console.log(err);
