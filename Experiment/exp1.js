@@ -9,7 +9,6 @@ button.on("click", () => console.log("Button clicked!"));
 button.on("mouseover", () => console.log("Mouse is over the button!"));
 button.emit("click");
 button.emit("mouseover");
-
 console.log("Event loop demo: Start");
 process.nextTick(() => console.log("process.nextTick"));
 setTimeout(() => console.log("setTimeout"), 0);
