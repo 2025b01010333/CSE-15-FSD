@@ -1,6 +1,3 @@
-// Experiment 6: Express routes serve HTML files using fs module
-// This program creates the HTML files automatically if they don't exist.
-// Setup: npm install express
 const express = require("express");
 const fs = require("fs");
 const path = require("path");
