@@ -1,5 +1,3 @@
-// Experiment 5: GET, POST, PUT and DELETE routes using Express
-// Setup: npm install express
 const express = require("express");
 const app = express();
 app.use(express.json());
