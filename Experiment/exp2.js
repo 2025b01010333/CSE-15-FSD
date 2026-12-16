@@ -10,7 +10,5 @@ console.log("Content:", fs.readFileSync(fileName, "utf8"));
 // UPDATE / append
 fs.appendFileSync(fileName, "\\nWelcome to Node.js!", "utf8");
 console.log("Updated content:\\n" + fs.readFileSync(fileName, "utf8"));
-
-// DELETE
 fs.unlinkSync(fileName);
 console.log("File deleted.");
