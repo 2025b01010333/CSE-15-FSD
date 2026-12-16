@@ -5,7 +5,7 @@
 // class MyEmitter extends EventEmitter{}
 
 // const  myEmitter=new MyEmitter();
-
+// myEmitter.on("greet",(name)=>{
 // myEmitter.on("greet", (name)=>{
 //    console.log(`hello ${name}`); //template literals`${}`
 
