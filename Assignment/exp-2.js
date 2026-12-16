@@ -6,8 +6,6 @@ fs.writeFile('student.txt', 'Name: Anurag\nCourse: B.Tech CSE', (err) => {
     }
 
     console.log('File created successfully.');
-
-    // READ
     fs.readFile('student.txt', 'utf8', (err, data) => {
         if (err) {
             console.log(err);
