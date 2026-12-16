@@ -1,6 +1,3 @@
-// Experiment 9: REST API using Express.js and MongoDB
-// Setup: npm install express mongodb
-// Make sure MongoDB is running locally.
 const express = require("express");
 const { MongoClient, ObjectId } = require("mongodb");
 
