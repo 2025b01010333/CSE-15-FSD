@@ -5,8 +5,6 @@ const fileName = "student.txt";
 // CREATE / overwrite
 fs.writeFileSync(fileName, "Hello, Student!", "utf8");
 console.log("File created.");
-
-// READ
 console.log("Content:", fs.readFileSync(fileName, "utf8"));
 
 // UPDATE / append
