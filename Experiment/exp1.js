@@ -1,4 +1,3 @@
-// Experiment 1: EventEmitter, event handling and event loop
 const EventEmitter = require("events");
 const customEvent = new EventEmitter();   
 customEvent.on("greet", (name) => console.log(`Hello , ${name}!`));
