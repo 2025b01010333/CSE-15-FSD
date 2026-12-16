@@ -1,5 +1,3 @@
-// Experiment 4: Basic GraphQL API using Express and express-graphql
-// Setup: npm init -y && npm install express graphql express-graphql
 const express = require("express");
 const { graphqlHTTP } = require("express-graphql");
 const { buildSchema } = require("graphql");
