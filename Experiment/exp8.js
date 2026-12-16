@@ -1,6 +1,3 @@
-// Experiment 8: MongoDB CRUD - insert 5, find age > 20, update with $set, delete one
-// Setup: npm install mongodb
-// Make sure MongoDB is running locally before executing.
 const { MongoClient } = require("mongodb");
 
 async function main() {
