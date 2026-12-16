@@ -15,5 +15,3 @@ process.nextTick(() => console.log("process.nextTick"));
 setTimeout(() => console.log("setTimeout"), 0);
 setImmediate(() => console.log("setImmediate"));
 console.log("Event loop demo: End");
-
-// Note: setTimeout(0) and setImmediate order can vary when scheduled
