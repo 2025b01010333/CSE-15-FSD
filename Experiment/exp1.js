@@ -17,4 +17,3 @@ setImmediate(() => console.log("setImmediate"));
 console.log("Event loop demo: End");
 
 // Note: setTimeout(0) and setImmediate order can vary when scheduled
-// from the main module. process.nextTick runs before these callbacks.
